@@ -1,0 +1,8 @@
+{
+    "doc_id": "string",               
+    "source_lang": "string",          
+    "pivot_text_en": "string",        
+    "date_translated": "string (ISO 8601)", 
+    "date_collected": "string (ISO 8601)", 
+    "translator": "string"            
+}
