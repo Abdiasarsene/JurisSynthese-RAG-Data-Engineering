@@ -1,1 +1,6 @@
+# Files
 .env
+
+# Folders
+fluentd/
+prometheus/
